@@ -1,0 +1,14 @@
+--extra-index-url https://download.pytorch.org/whl/cu134
+
+# Deep Learning (pins your cached CUDA 13.4 wheel)
+torch==2.15.0+cu134
+optuna
+pyyaml
+
+# Data Processing & Mathematics
+numpy
+pandas
+pyarrow
+
+# Generative AI & Large Language Models (LLMs)
+transformers
